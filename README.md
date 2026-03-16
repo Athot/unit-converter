@@ -96,7 +96,7 @@ CSS3
 
 ## Project URL
 
-https://github.com/Athot/unit-converter.git
+https://github.com/Athot/unit-converter
 
 ## Project Page URL
 

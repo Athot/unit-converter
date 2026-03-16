@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const WeightScreen = () => {
+const NumberGuessingGame = () => {
   let ans;
   const lengthUnits = [
     {
@@ -272,4 +272,4 @@ const WeightScreen = () => {
   );
 };
 
-export default WeightScreen;
+export default NumberGuessingGame;
